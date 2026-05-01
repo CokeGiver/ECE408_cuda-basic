@@ -1,1 +1,10 @@
+build/
+*.o
+*.out
+*.log
+*.exe
 .vscode/
+.DS_Store
+
+# generated test outputs
+test_data/**/res.raw
