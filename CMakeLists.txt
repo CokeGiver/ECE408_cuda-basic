@@ -39,6 +39,8 @@ include_directories("lib/")
 # cuda implementations
 CUDA_ADD_EXECUTABLE(MP1_Implement src/mp1.cu ${wbhdr} ${wbsrc})
 CUDA_ADD_EXECUTABLE(MP2_Implement src/mp2.cu ${wbhdr} ${wbsrc})
+CUDA_ADD_EXECUTABLE(MP3_Implement src/mp3.cu ${wbhdr} ${wbsrc})
+
 # Dataset generator
 CUDA_ADD_EXECUTABLE(MP1_Dataset tools/mp1_dataset.cpp ${wbhdr} ${wbsrc})
 CUDA_ADD_EXECUTABLE(MP2_Dataset tools/mp2_dataset.cpp ${wbhdr} ${wbsrc})
